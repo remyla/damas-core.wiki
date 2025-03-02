@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/Authentication.md) for the up-to-date inline documentation
+
 The authentication in damas-core is based upon the JSON Web Token (RFC 7519) authentication and secure transmission. You can find some resources here:
 * [JSON Web Token](https://en.wikipedia.org/wiki/JSON_Web_Token) - Wikipedia page
 * [jwt.io](https://jwt.io/) - and [Introduction](https://jwt.io/introduction/)
