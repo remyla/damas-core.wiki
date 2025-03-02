@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/2-Connect.md) for the up-to-date inline documentation
+
 This page explains how to connect to an existing server. https://demo.damas.io is a fresh damas-core server on which you can test the clients. To setup a new server, read [[Installation|1 Installation]]. Replace the demo server URL with your server's URL to connect to it. 
 
 ## Python
