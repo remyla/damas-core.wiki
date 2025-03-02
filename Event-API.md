@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/Event-API.md) for the up-to-date inline documentation
+
 The events fired by a damas-core server can be listened by an external process using [socket.io](https://socket.io/).
 
 For the internal API specifications, and how it was implemented, please see [pull #112](https://github.com/remyla/damas-core/pull/112#issuecomment-218803699).
