@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/Database-Administration.md) for the up-to-date inline documentation
+
 ### Database dump and restore
 Don't forget to backup the database before doing mass changes. You can create a script for that purpose.
 
