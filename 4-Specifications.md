@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/4-Specifications.md) for the up-to-date inline documentation
+
 The communication protocol used by damas-core clients and servers is based on [JSON data-interchange format](http://json.org) over [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol).
 
 ## Set of operations
