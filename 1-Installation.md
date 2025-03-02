@@ -1,7 +1,7 @@
 > [!CAUTION]
 > THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
 >
-> Please follow [this link](doc/1-Installation.md) for the up-to-date inline documentation
+> Please follow [this link](../../blob/master/doc/1-Installation.md) for the up-to-date inline documentation
 
 :information_source: This page explains how to install a new server. If you need to connect to an existing server, you can directly go to [[2 Connect]].
 
