@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/Extensions.md) for the up-to-date inline documentation
+
 Extensions give new behaviors to the nodejs-server: extend the api, manage user authentication, permissions. This page gives a list of the extensions which are provided in the repository. The extensions are loaded at startup and are listed in the configuration file `conf.json`. They are loaded by order of appearance in that file. The extensions are defined using a simple format:
 ```json
 {
