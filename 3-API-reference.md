@@ -1,7 +1,7 @@
 > [!CAUTION]
 > THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
 >
-> Please follow [this link](../../blob/master/doc/3-API-Reference.md) for the up-to-date inline documentation
+> Please follow [this link](../blob/master/doc/3-API-Reference.md) for the up-to-date inline documentation
 
 The damas-core API is available for Python and Javascript.  
 Read the [[2 Connect]] documentation to setup a client environment.
