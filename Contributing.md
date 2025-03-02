@@ -1,3 +1,8 @@
+> [!CAUTION]
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+>
+> Please follow [this link](../blob/master/doc/Contributing.md) for the up-to-date inline documentation
+
 # Table of Contents
 * [Running Tests](#running-tests)
 * [JS Code Conventions](#js-code-conventions)
