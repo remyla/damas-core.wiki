@@ -1,1 +1,1 @@
-Pge moved to [/doc/README.md](../blob/master/doc/README.md)
+Page moved to [/doc/README.md](../blob/master/doc/README.md)
