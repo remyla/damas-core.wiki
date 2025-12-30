@@ -1,4 +1,4 @@
 > [!CAUTION]
-> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION  
+> THE WIKI DOCUMENTATION PAGES MOVED TO INLINE REPOSITORY DOCUMENTATION
 >
-> Follow [this link](../blob/master/doc/Authentication.md) for the up-to-date inline documentation
+> Read [/doc/Authentication.md](../blob/master/doc/Authentication.md) for the up-to-date documentation
