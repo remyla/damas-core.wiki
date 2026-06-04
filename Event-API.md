@@ -1,1 +1,1 @@
-Page moved to [/doc/Event-API.md](../blob/master/doc/Event-API.md)
+Page moved to [/docs/Event-API.md](../blob/master/docs/Event-API.md)
