@@ -1,1 +1,1 @@
-Page moved to [/doc/Extensions.md](../blob/master/doc/Extensions.md)
+Page moved to [/server-nodejs/extensions/README.md](../blob/master/server-nodejs/extensions/README.md)
