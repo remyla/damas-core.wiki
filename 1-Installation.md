@@ -1,1 +1,1 @@
-Page moved to [/doc/1-Installation.md](../blob/master/doc/1-Installation.md)
+Page moved to [/docs/1-Installation.md](../blob/master/docs/1-Installation.md)
