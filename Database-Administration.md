@@ -1,1 +1,1 @@
-Page moved to [/doc/Database-Administration.md](../blob/master/doc/Database-Administration.md)
+Page moved to [/docs/Database-Administration.md](../blob/master/docs/Database-Administration.md)
