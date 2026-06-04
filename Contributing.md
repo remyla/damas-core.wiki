@@ -1,1 +1,1 @@
-Page moved to [/doc/Contributing.md](../blob/master/doc/Contributing.md)
+Page moved to [/docs/Contributing.md](../blob/master/docs/Contributing.md)
