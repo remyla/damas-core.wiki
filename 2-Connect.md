@@ -1,1 +1,1 @@
-Page moved to [/doc/2-Connect.md](../blob/master/doc/2-Connect.md)
+Page moved to [/docs/2-Connect.md](../blob/master/docs/2-Connect.md)
