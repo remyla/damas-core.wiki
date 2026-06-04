@@ -1,1 +1,1 @@
-Page moved to [/doc/3-API-Reference.md](../blob/master/doc/3-API-Reference.md)
+Page moved to [/docs/3-API-Reference.md](../blob/master/docs/3-API-Reference.md)
