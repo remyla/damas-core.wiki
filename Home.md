@@ -1,1 +1,1 @@
-Page moved to [/doc/README.md](../blob/master/doc/README.md)
+Page moved to [/docs/README.md](../blob/master/docs/README.md)
